@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Construction Plastering | Golden City Plastering — Bendigo, Victoria</title>
+  <meta name="description" content="Professional new construction plastering in Bendigo, Central Victoria and Greater Melbourne. Complete plasterboard installation and finishing for new homes and construction projects." />
+  <meta name="theme-color" content="#1a1a1a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --color-bg: #FAF8F5; --color-bg-alt: #F0ECE6; --color-surface: #FFFFFF; --color-text: #1A1A1A; --color-text-muted: #6B6560; --color-primary: #C8982C; --color-primary-dark: #A67B1E; --color-border: #E0DBD3; --font-heading: 'DM Serif Display', serif; --font-body: 'DM Sans', sans-serif; --radius: 8px; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--color-text); background-color: var(--color-bg); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; height: auto; display: block; } a { color: inherit; text-decoration: none; } ul { list-style: none; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(250, 248, 245, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--color-border); transition: box-shadow 0.3s; }
+    .header.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .logo { font-family: var(--font-heading); font-size: 1.35rem; color: var(--color-text); display: flex; align-items: center; gap: 10px; }
+    .logo-icon { width: 36px; height: 36px; background: var(--color-primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .logo-icon svg { width: 20px; height: 20px; fill: #fff; }
+    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links a { font-size: 0.95rem; font-weight: 500; color: var(--color-text-muted); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--color-text); }
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--color-text); color: var(--color-bg); font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; padding: 12px 28px; border: none; border-radius: 50px; cursor: pointer; transition: all 0.25s; text-decoration: none; }
+    .btn-primary:hover { background: var(--color-primary-dark); color: #fff; transform: translateY(-1px); }
+    .nav-toggle { display: none; background: none; border: none; cursor: pointer; width: 32px; height: 32px; position: relative; z-index: 110; }
+    .nav-toggle span { display: block; width: 24px; height: 2px; background: var(--color-text); position: absolute; left: 4px; transition: all 0.3s; }
+    .nav-toggle span:nth-child(1) { top: 8px; } .nav-toggle span:nth-child(2) { top: 15px; } .nav-toggle span:nth-child(3) { top: 22px; }
+    .nav-toggle.active span:nth-child(1) { top: 15px; transform: rotate(45deg); } .nav-toggle.active span:nth-child(2) { opacity: 0; } .nav-toggle.active span:nth-child(3) { top: 15px; transform: rotate(-45deg); }
+    .mobile-nav { display: none; position: fixed; inset: 0; z-index: 105; background: var(--color-bg); padding: 100px 24px 40px; flex-direction: column; gap: 8px; }
+    .mobile-nav.active { display: flex; }
+    .mobile-nav a { font-size: 1.25rem; font-weight: 600; padding: 16px 0; border-bottom: 1px solid var(--color-border); display: block; }
+    .mobile-nav .btn-primary { margin-top: 24px; text-align: center; justify-content: center; }
+    .service-hero { margin-top: 72px; position: relative; overflow: hidden; min-height: 50vh; display: flex; align-items: center; }
+    .service-hero-bg { position: absolute; inset: 0; z-index: 0; } .service-hero-bg img { width: 100%; height: 100%; object-fit: cover; }
+    .service-hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(26,26,26,0.85) 0%, rgba(26,26,26,0.5) 100%); z-index: 1; }
+    .service-hero-content { position: relative; z-index: 2; max-width: 700px; padding: 80px 0; }
+    .service-hero-breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: rgba(255,255,255,0.6); margin-bottom: 20px; }
+    .service-hero-breadcrumb a { color: rgba(255,255,255,0.6); transition: color 0.2s; } .service-hero-breadcrumb a:hover { color: #fff; }
+    .service-hero-breadcrumb svg { width: 14px; height: 14px; stroke: rgba(255,255,255,0.4); }
+    .service-hero h1 { font-family: var(--font-heading); font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.1; color: #fff; margin-bottom: 16px; }
+    .service-hero p { font-size: 1.15rem; color: rgba(255,255,255,0.8); line-height: 1.7; max-width: 560px; }
+    .section { padding: 80px 0; }
+    .section-label { display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-primary); margin-bottom: 12px; }
+    .section-title { font-family: var(--font-heading); font-size: clamp(1.75rem, 3.5vw, 2.5rem); line-height: 1.15; margin-bottom: 16px; text-wrap: balance; }
+    .service-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+    .service-detail-content h2 { font-family: var(--font-heading); font-size: 1.75rem; margin-bottom: 20px; }
+    .service-detail-content p { font-size: 1.05rem; color: var(--color-text-muted); line-height: 1.7; margin-bottom: 20px; }
+    .service-detail-content ul { margin-bottom: 20px; padding-left: 0; }
+    .service-detail-content ul li { position: relative; padding-left: 28px; margin-bottom: 12px; font-size: 1rem; color: var(--color-text-muted); line-height: 1.6; }
+    .service-detail-content ul li::before { content: ''; position: absolute; left: 0; top: 10px; width: 12px; height: 12px; border-radius: 50%; background: rgba(200,152,44,0.2); border: 2px solid var(--color-primary); }
+    .service-sidebar { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 16px; padding: 36px; position: sticky; top: 100px; }
+    .service-sidebar h3 { font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 20px; }
+    .service-sidebar-list a { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: var(--radius); font-size: 0.95rem; font-weight: 500; color: var(--color-text-muted); transition: all 0.2s; margin-bottom: 4px; }
+    .service-sidebar-list a:hover, .service-sidebar-list a.active { background: rgba(200,152,44,0.08); color: var(--color-primary-dark); }
+    .service-sidebar-list a.active { font-weight: 700; border-left: 3px solid var(--color-primary); }
+    .service-sidebar-list a svg { width: 18px; height: 18px; stroke: currentColor; fill: none; flex-shrink: 0; }
+    .areas-banner { background: var(--color-bg-alt); }
+    .areas-banner-inner { text-align: center; }
+    .areas-banner-inner p { font-size: 1.05rem; color: var(--color-text-muted); line-height: 1.7; max-width: 700px; margin: 0 auto 12px; }
+    .areas-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; }
+    .areas-tags span { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 50px; padding: 8px 20px; font-size: 0.9rem; font-weight: 500; }
+    .cta-banner { background: var(--color-text); border-radius: 16px; padding: 56px 64px; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+    .cta-banner h3 { font-family: var(--font-heading); font-size: 1.75rem; margin-bottom: 12px; color: #fff; }
+    .cta-banner p { font-size: 1rem; color: rgba(255,255,255,0.7); max-width: 500px; line-height: 1.6; }
+    .btn-gold { display: inline-flex; align-items: center; gap: 8px; background: var(--color-primary); color: #fff; font-family: var(--font-body); font-size: 0.95rem; font-weight: 600; padding: 14px 32px; border: none; border-radius: 50px; cursor: pointer; transition: all 0.25s; text-decoration: none; white-space: nowrap; }
+    .btn-gold:hover { background: var(--color-primary-dark); }
+    .footer { background: var(--color-text); color: rgba(255,255,255,0.7); padding: 56px 0 32px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-brand .logo { color: #fff; margin-bottom: 16px; } .footer-brand .logo-icon { background: var(--color-primary); }
+    .footer-brand p { font-size: 0.9rem; line-height: 1.7; max-width: 320px; }
+    .footer h4 { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.5); margin-bottom: 20px; }
+    .footer-links a { display: block; font-size: 0.9rem; padding: 4px 0; transition: color 0.2s; } .footer-links a:hover { color: var(--color-primary); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; }
+    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; } .fade-up.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 768px) { .nav-links { display: none; } .nav-toggle { display: block; } .service-hero { min-height: 40vh; } .service-detail-grid { grid-template-columns: 1fr; gap: 40px; } .service-sidebar { position: static; } .cta-banner { flex-direction: column; padding: 40px 32px; text-align: center; } .footer-grid { grid-template-columns: 1fr; gap: 32px; } .footer-bottom { flex-direction: column; gap: 12px; text-align: center; } }
+  </style>
+</head>
+<body>
+  <header class="header" id="header" role="banner"><nav class="container nav" aria-label="Main navigation"><a href="../index.html" class="logo" aria-label="Golden City Plastering Home"><span class="logo-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 21h18v-2H3v2zm0-4h18v-2H3v2zm0-4h18v-2H3v2zm0-4h18V7H3v2zm0-6v2h18V3H3z"/></svg></span>Golden City Plastering</a><div class="nav-links"><a href="../index.html">Home</a><a href="../index.html#services">Services</a><a href="../index.html#about">About</a><a href="../index.html#areas">Service Areas</a><a href="../index.html#contact" class="btn-primary">Get a Quote</a></div><button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button></nav></header>
+  <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="Mobile navigation"><a href="../index.html" onclick="closeMobileNav()">Home</a><a href="../index.html#services" onclick="closeMobileNav()">Services</a><a href="../index.html#about" onclick="closeMobileNav()">About</a><a href="../index.html#areas" onclick="closeMobileNav()">Service Areas</a><a href="../index.html#contact" class="btn-primary" onclick="closeMobileNav()">Get a Quote</a></div>
+
+  <section class="service-hero" role="banner">
+    <div class="service-hero-bg"><img src="../images/new-construction.jpg" alt="Plasterboard installation in a new home under construction" /></div>
+    <div class="service-hero-overlay"></div>
+    <div class="container service-hero-content">
+      <div class="service-hero-breadcrumb"><a href="../index.html">Home</a><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg><a href="../index.html#services">Services</a><svg fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg><span style="color: rgba(255,255,255,0.9);">New Construction Plastering</span></div>
+      <h1>New Construction Plastering</h1>
+      <p>Installation and finishing of plasterboard for new homes and construction projects, including working with building plans, installing insulation, fixing panels and preparing surfaces for final finishes.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="service-detail-grid fade-up">
+        <div class="service-detail-content">
+          <span class="section-label">Service Overview</span>
+          <h2>New Construction Plastering Services</h2>
+          <p>Golden City Plastering is a professional plastering contractor based in Bendigo, Victoria, servicing Central Victoria, the Greater Melbourne region and surrounding towns across the state. We specialise in domestic and commercial plastering solutions -- from small patch-up jobs to complete plasterboard installations and major construction projects.</p>
+          <p>Our new construction plastering service covers the installation and finishing of plasterboard for new homes and construction projects, including working with building plans, installing insulation, fixing panels and preparing surfaces for final finishes.</p>
+          <h3 style="font-family: var(--font-heading); font-size: 1.3rem; margin: 32px 0 16px;">What We Cover</h3>
+          <ul>
+            <li>Full plasterboard installation from building plans</li>
+            <li>Insulation installation and integration</li>
+            <li>Panel fixing and securing</li>
+            <li>Jointing, setting and finishing</li>
+            <li>Surface preparation for painting and final finishes</li>
+            <li>New homes, townhouses, apartments and commercial builds</li>
+          </ul>
+          <p>We are fully equipped to handle residential homes, commercial offices, shop fit-outs, factories, apartment developments and large-scale construction projects across Bendigo, Central Victoria and the Greater Melbourne region.</p>
+        </div>
+        <aside class="service-sidebar">
+          <h3>Our Services</h3>
+          <div class="service-sidebar-list">
+            <a href="wall-ceiling-plastering.html"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>Wall &amp; Ceiling Plastering</a>
+            <a href="plaster-repairs.html"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>Plaster Repairs &amp; Restoration</a>
+            <a href="insurance-repairs.html"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Insurance &amp; Damage Repairs</a>
+            <a href="cornice-installation.html"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>Cornice Installation</a>
+            <a href="new-construction.html" class="active"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>New Construction Plastering</a>
+            <a href="suspended-ceilings.html"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>Suspended Ceilings</a>
+            <a href="diy-support.html"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>DIY Support Packages</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section areas-banner"><div class="container"><div class="areas-banner-inner fade-up"><span class="section-label">Where We Work</span><h2 class="section-title">Servicing Bendigo, Central Victoria &amp; Greater Melbourne</h2><p>Golden City Plastering operates across Bendigo, Central Victoria, the Greater Melbourne region and many surrounding towns across the state. We are equipped to handle residential, commercial, shop fit-outs, factories, apartments and large-scale projects.</p><div class="areas-tags"><span>Bendigo</span><span>Golden Square</span><span>Eaglehawk</span><span>Epsom</span><span>Kangaroo Flat</span><span>Strathfieldsaye</span><span>Castlemaine</span><span>Kyneton</span><span>Gisborne</span><span>Greater Melbourne</span></div></div></div></section>
+
+  <section class="section"><div class="container"><div class="cta-banner fade-up"><div><h3>Ready to Get Started?</h3><p>Contact Golden City Plastering today for a free quote or consultation on your new construction plastering project.</p></div><a href="../index.html#contact" class="btn-gold">Request a Quote <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div></div></section>
+
+  <footer class="footer" role="contentinfo"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="../index.html" class="logo" aria-label="Golden City Plastering Home"><span class="logo-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 21h18v-2H3v2zm0-4h18v-2H3v2zm0-4h18v-2H3v2zm0-4h18V7H3v2zm0-6v2h18V3H3z" fill="white"/></svg></span>Golden City Plastering</a><p>Professional plastering contractor based in Bendigo, Victoria. Quality craftsmanship for domestic and commercial projects across Central Victoria and Greater Melbourne.</p></div><div><h4>Quick Links</h4><div class="footer-links"><a href="../index.html">Home</a><a href="../index.html#services">Services</a><a href="../index.html#about">About Us</a><a href="../index.html#areas">Service Areas</a><a href="../index.html#contact">Contact</a></div></div><div><h4>Services</h4><div class="footer-links"><a href="wall-ceiling-plastering.html">Wall &amp; Ceiling</a><a href="plaster-repairs.html">Plaster Repairs</a><a href="insurance-repairs.html">Insurance Repairs</a><a href="cornice-installation.html">Cornice Installation</a><a href="new-construction.html">New Construction</a><a href="suspended-ceilings.html">Suspended Ceilings</a><a href="diy-support.html">DIY Support</a></div></div></div><div class="footer-bottom"><span>&copy; 2026 Golden City Plastering. All rights reserved.</span><span>Bendigo, Victoria, Australia</span></div></div></footer>
+
+  <script>
+    const header = document.getElementById('header'); window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 20); });
+    const navToggle = document.getElementById('navToggle'); const mobileNav = document.getElementById('mobileNav');
+    navToggle.addEventListener('click', () => { const isActive = navToggle.classList.toggle('active'); mobileNav.classList.toggle('active'); navToggle.setAttribute('aria-expanded', isActive); document.body.style.overflow = isActive ? 'hidden' : ''; });
+    function closeMobileNav() { navToggle.classList.remove('active'); mobileNav.classList.remove('active'); navToggle.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
+    const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
